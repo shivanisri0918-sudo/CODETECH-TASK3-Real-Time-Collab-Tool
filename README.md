@@ -1,31 +1,24 @@
-Real-Time Collaboration Tool
+# Real-Time Collaboration Tool
 
-Description
+A real-time collaborative text editor built using Node.js, Express, and Socket.IO.  
+Multiple users can edit text simultaneously and see live updates instantly.
 
-A real-time collaboration tool built using Node.js, Express, and Socket.IO. Multiple users can edit text simultaneously and view changes instantly.
-
-Features
-
+## 🚀 Features
 - Real-time text synchronization
 - Multiple user support
-- Online user counter
-- Simple and responsive interface
+- Live online users counter
+- Simple and responsive UI
 
-Technologies Used
-
+## 🛠️ Tech Stack
 - Node.js
 - Express.js
 - Socket.IO
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS, JavaScript
 
-How to Run
+## 📷 Project Demo
+Open the app in two browser tabs and start typing to see live changes.
 
-1. Install dependencies using npm install
-2. Start the server using node server.js
-3. Open http://localhost:3000 in your browser
-
-Author
-
-Shivani
+## ▶️ How to Run
+```bash
+npm install
+node server.js
